@@ -5,6 +5,7 @@ defmodule AshRemote.MixProject do
     [
       app: :ash_remote,
       version: "0.1.0",
+      package: [licenses: ["MIT"]],
       elixir: "~> 1.18",
       elixirc_paths: elixirc_paths(Mix.env()),
       start_permanent: Mix.env() == :prod,

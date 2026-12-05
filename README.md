@@ -198,3 +198,8 @@ The suite includes the full end-to-end path (`test/ash_remote/e2e_test.exs`):
 dump a manifest from the reference backend → generate client resources → compile
 them → drive CRUD + relationship/calculation/aggregate loads over real HTTP
 against the running backend. See `DECISIONS.md` for design decisions.
+
+## License
+
+This repository, including `packages/ash_cloner` and the example applications,
+is licensed under the [MIT License](LICENSE).
