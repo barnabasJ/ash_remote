@@ -5,6 +5,7 @@ defmodule AshCloner.MixProject do
     [
       app: :ash_cloner,
       version: "0.1.0",
+      package: [licenses: ["MIT"]],
       elixir: "~> 1.18",
       elixirc_paths: elixirc_paths(Mix.env()),
       # Monorepo dev convenience: reuse the parent repo's already-fetched deps

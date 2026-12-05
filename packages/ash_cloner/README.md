@@ -120,3 +120,7 @@ Developed inside the [ash_remote](../..) repo, which uses the same apply
 engine for its manifest-generated remote resources. Not yet published to
 hex (the `mix.exs` shares the parent repo's deps and lockfile for offline
 development; that must be unwound before publishing).
+
+## License
+
+AshCloner is licensed under the [MIT License](LICENSE).
